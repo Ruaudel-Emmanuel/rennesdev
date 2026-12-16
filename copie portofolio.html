@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfolio – Emmanuel Ruaudel · Automatisation IA & API</title>
+  <meta
+    name="description"
+    content="Portfolio de projets en automatisation, API, IA, reporting et VBA : des cas concrets avec gains de temps, baisse des erreurs et résultats mesurables."
+  />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://rennesdev.fr/portofolio.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Portfolio – Emmanuel Ruaudel · Automatisation IA & API" />
+  <meta
+    property="og:description"
+    content="Des cas concrets en automatisation, API, IA, reporting et VBA avec résultats mesurables."
+  />
+  <meta property="og:url" content="https://rennesdev.fr/portofolio.html" />
+  <meta property="og:site_name" content="RennesDev" />
+  <meta property="og:image" content="https://rennesdev.fr/banniere-codeur.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio – Emmanuel Ruaudel · Automatisation IA & API" />
+  <meta
+    name="twitter:description"
+    content="Cas clients concrets en automatisation, API, IA, reporting et VBA."
+  />
+  <meta name="twitter:image" content="https://rennesdev.fr/banniere-codeur.jpg" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <script async src="https://tally.so/widgets/embed.js"></script>
+</head>
+
+<body>
+
+
+<nav>
+  <div class="nav .container">
+    <div class="nav-links">
+      <a href="index.html">Index</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="appli.html">Outils gratuits</a>
+      <a href="https://www.malt.fr/profile/emmanuelruaudel" target="_blank">Malt</a>
+      <a href="https://www.linkedin.com/in/emmanuel-ruaudel-bb5059362/" target="_blank">Linkedin</a>
+      </div>
+  </div>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div><h2 class="section-title">Ce que mes clients ont <span>gagné</span> grâce à l'automatisation</h2>
+
+      <p class="section-sub">Des projets concrets, juste du temps et de l'argent économisés.
+
+      </p>
+    </div>
+  </section>
+
+
+  <!-- STATS BAND -->
+
+  <section class="stats-band">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="number">+1 200 h</div>
+        <div class="label">économisées tous clients confondus</div>
+      </div>
+      <div class="stat-item">
+        <div class="number">−95 %</div>
+        <div class="label">temps de traitement (enrichissement données)</div>
+      </div>
+      <div class="stat-item">
+        <div class="number">−80 %</div>
+        <div class="label">erreurs de saisie manuelle</div>
+      </div>
+      <div class="stat-item">
+        <div class="number">&lt; 2 mois</div>
+        <div class="label">retour sur investissement moyen</div>
+      </div>
+      <div class="stat-item">
+        <div class="number">10 h/sem</div>
+        <div class="label">récupérées en moyenne par client</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAS CLIENTS -->
+  <section class="section" id="cas-clients">
+    <div class="container">
+      <h2 class="section-title">Cas clients</h2>
+      <p class="section-sub">Chaque mission part d'un problème concret. Voici ce qui a été livré, et ce que ça a changé.</p>
+
+      <!-- FILTRES -->
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterCards('all', this)">Tous</button>
+        <button class="filter-btn" onclick="filterCards('automation', this)">Automatisation</button>
+        <button class="filter-btn" onclick="filterCards('api', this)">API & Intégrations</button>
+        <button class="filter-btn" onclick="filterCards('reporting', this)">Reporting & PDF</button>
+        <button class="filter-btn" onclick="filterCards('vba', this)">VBA & Excel</button>
+        <button class="filter-btn" onclick="filterCards('scraping', this)">Scraping & Données</button>
+      </div>
+
+      <!-- GRILLE CARTES -->
+      <div class="cards-grid" id="cards-grid">
+
+        <!-- CAS 1 : Enrichissement Google Sheets / N8N -->
+        <div class="case-card" data-category="automation api">
+          <div class="card-header">
+            <span class="card-tag tag-automation">Automatisation</span>
+            <span class="card-icon">⚡</span>
+          </div>
+          <div class="card-metric">−95 %</div>
+          <div class="card-metric-label">de temps de traitement</div>
+          <h3>Enrichissement massif de données – PME e-commerce</h3>
+          <p class="context">
+            Des milliers de lignes Google Sheets à enrichir via des API externes.
+            Traitement manuel : <strong>8h par lot</strong>, tâches bloquées, erreurs non tracées,
+            perte de données en cas d'interruption.
+          </p>
+          <ul class="card-results">
+            >8h → moins de 25 min par lot de traitement</li>
+            >100 000 lignes traitées sans intervention manuelle</li>
+            >100 % des erreurs tracées et loguées automatiquement</li>
+            >Dashboard KPI temps réel (taux de succès, durée, volume)</li>
+            >Zéro perte de données grâce à la préservation des sources</li>
+          </ul>
+          <div class="card-stack">N8N · Google Sheets API · REST API · Traitement batch asynchrone</div>
+        </div>
+
+        <!-- CAS 2 : Automatisation parcours client Zapier + Python -->
+        <div class="case-card" data-category="automation api">
+          <div class="card-header">
+            <span class="card-tag tag-api">API & Intégrations</span>
+            <span class="card-icon">🔄</span>
+          </div>
+          <div class="card-metric">100 %</div>
+          <div class="card-metric-label">du parcours client automatisé</div>
+          <h3>Parcours client end-to-end – SaaS / Infoproduit</h3>
+          <p class="context">
+            Inscription, paiement, livraison de contenu et relances gérés manuellement.
+            Risque d'oublis, de retards et d'expériences client dégradées.
+          </p>
+          <ul class="card-results">
+            >Inscription automatique + email de bienvenue instantané</li>
+            >Templates email responsifs générés dynamiquement</li>
+            >Webhooks Stripe/PayPal intégrés, livraison post-paiement automatisée</li>
+            >Gestion avancée des erreurs avec récupération intelligente</li>
+            >Flux d'authentification API sécurisé</li>
+          </ul>
+          <div class="card-stack">Zapier · Python · Stripe · PayPal · Gmail API</div>
+        </div>
+
+        <!-- CAS 3 : Automatisation admin PME / Indépendants -->
+        <div class="case-card" data-category="automation reporting">
+          <div class="card-header">
+            <span class="card-tag tag-automation">Automatisation</span>
+            <span class="card-icon">🕐</span>
+          </div>
+          <div class="card-metric">10 h/sem</div>
+          <div class="card-metric-label">récupérées sur les tâches administratives</div>
+          <h3>Automatisation administrative – PME & indépendants</h3>
+          <p class="context">
+            Saisie manuelle, relances oubliées, rapports Excel refaits à zéro chaque semaine.
+            Des frictions invisibles qui coûtaient cher en temps et en concentration.
+          </p>
+          <ul class="card-results">
+            >−80 % d'erreurs de saisie</li>
+            >Délais de traitement divisés par 3 sur devis et factures</li>
+            >ROI atteint en moins de 2 mois</li>
+            >Relances clients automatisées, zéro oubli</li>
+          </ul>
+          <div class="card-stack">Python · Django · FastAPI · N8N · Make · Zapier</div>
+        </div>
+
+        <!-- CAS 4 : Générateur de devis VBA – Ville de Rennes -->
+        <div class="case-card" data-category="vba reporting">
+          <div class="card-header">
+            <span class="card-tag tag-vba">VBA & Excel</span>
+            <span class="card-icon">📋</span>
+          </div>
+          <div class="card-metric">−60 %</div>
+          <div class="card-metric-label">de temps par devis produit</div>
+          <h3>Générateur de devis automatisé – Ville de Rennes (Maîtrise d'œuvre)</h3>
+          <p class="context">
+            Service espaces verts : chaque devis de travaux paysagers prenait 1h30 à produire
+            manuellement depuis un bordereau de prix non centralisé.
+          </p>
+          <ul class="card-results">
+            >1h30 → 30 min par devis (−60 %)</li>
+            >40 à 60 heures économisées par an</li>
+            >Catalogue centralisé avec filtrage et sélection rapide</li>
+            >Calcul automatique des montants (RECHERCHEV + macros VBA)</li>
+            >Export propre, sans lignes vides, prêt à imprimer</li>
+          </ul>
+          <div class="card-stack">VBA · Excel · Macros · Bordereau de prix structuré</div>
+        </div>
+
+        <!-- CAS 5 : Générateur devis VBA 2010 – Mairie Rennes -->
+        <div class="case-card" data-category="vba reporting">
+          <div class="card-header">
+            <span class="card-tag tag-vba">VBA & Excel</span>
+            <span class="card-icon">🏛️</span>
+          </div>
+          <div class="card-metric">+fiabilité</div>
+          <div class="card-metric-label">et lisibilité des devis publics</div>
+          <h3>Générateur de devis v1 – Mairie de Rennes (2010)</h3>
+          <p class="context">
+            Première version de l'outil pour la maîtrise d'œuvre municipale.
+            Processus de devis non standardisé, lignes vides à supprimer manuellement,
+            aucun filtre par famille de travaux.
+          </p>
+          <ul class="card-results">
+            >Masquage automatique des lignes vides à l'impression</li>
+            >Filtrage par famille (terrassement, plantations, réseaux…)</li>
+            >Interface de sélection : code, libellé, unité, quantité, prix HT</li>
+            >Adoption rapide par les équipes grâce à l'ergonomie soignée</li>
+          </ul>
+          <div class="card-stack">VBA · Excel · Macros de filtrage · Export impression</div>
+        </div>
+
+        <!-- CAS 6 : Génération rapports PDF automatisés -->
+        <div class="case-card" data-category="reporting automation">
+          <div class="card-header">
+            <span class="card-tag tag-reporting">Reporting & PDF</span>
+            <span class="card-icon">📄</span>
+          </div>
+          <div class="card-metric">÷3</div>
+          <div class="card-metric-label">sur les délais de génération de rapports</div>
+          <h3>Rapports PDF automatisés – Clients récurrents</h3>
+          <p class="context">
+            Génération manuelle de rapports depuis des données Google Sheets : mise en forme longue,
+            risques d'erreurs de copier-coller, envoi oublié.
+          </p>
+          <ul class="card-results">
+            >Génération automatique depuis Google Sheets → PDF mis en page</li>
+            >Envoi automatisé par email à chaque destinataire</li>
+            >Templates personnalisables via Jinja2</li>
+            >Délais divisés par 3, zéro intervention manuelle</li>
+          </ul>
+          <div class="card-stack">Python · Jinja2 · WeasyPrint · Gmail API · Google Sheets</div>
+        </div>
+
+      </div><!-- /cards-grid -->
+    </div>
+  </section>
+
+  <!-- TIMELINE EXPÉRIENCES -->
+  <section class="section section-alt" id="parcours">
+    <div class="container">
+      <h2 class="section-title">Parcours & expériences clés</h2>
+      <p class="section-sub">15 ans de terrain avant le code — je comprends les contraintes métier avant de coder la solution.</p>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="date">2025 – présent</div>
+            <h3>Développeur Full Stack – Automatisation parcours client</h3>
+            <p>Automatisation complète : inscription, email, paiement Stripe/PayPal, livraison de contenu, gestion d'erreurs. Stack Zapier + Python.</p>
+            <span class="timeline-badge">Parcours client 100 % automatisé</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="date">2025 – 2026</div>
+            <h3>Workflow N8N – Enrichissement données à grande échelle</h3>
+            <p>Traitement batch asynchrone de 100 000 lignes Google Sheets. Temps réduit de 8h à 25 min. Dashboard KPI temps réel.</p>
+            <span class="timeline-badge">−95 % temps de traitement</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="date">2026</div>
+            <h3>Automatisation administrative – PME & indépendants</h3>
+            <p>Facturation, relances, rapports, synchronisation d'outils. Jusqu'à 10h/semaine récupérées. ROI en moins de 2 mois.</p>
+            <span class="timeline-badge">10 h/semaine récupérées</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="date">2020</div>
+            <h3>Développeur VBA – Générateur de devis paysagers · Ville de Rennes</h3>
+            <p>Outil de génération de devis pour la maîtrise d'œuvre. Catalogue centralisé, calcul automatique, export propre.</p>
+            <span class="timeline-badge">40–60 h/an économisées</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="date">2010</div>
+            <h3>Développeur VBA – Générateur de devis v1 · Mairie de Rennes</h3>
+            <p>Première automatisation du processus devis pour le service espaces verts. Filtrage, masquage, ergonomie impression.</p>
+            <span class="timeline-badge">Adoption immédiate par les équipes</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <h2>Vous voulez le même résultat ?</h2>
+    <p>Décrivez-moi vos tâches les plus chronophages. Je reviens vers vous sous 24h avec une proposition concrète et chiffrée.</p>
+
+      
+        <!-- CONTACT -->
+
+  <a data-tally-open="WO26DL" data-tally-emoji-text="👋">
+    <span class="btn-primary">Parlez de votre projet</span>
+  </a>
+
+
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © Emmanuel Ruaudel –
+    <a href="https://rennesdev.fr/">rennesdev.fr</a> ·
+    <a href="https://www.linkedin.com/in/emmanuelruaudel-bb5059362" target="_blank">LinkedIn</a> ·
+    <a href="https://www.malt.fr/profile/emmanuelruaudel" target="_blank">Malt</a>
+  </footer>
+
+  <!-- JS FILTRES -->
+  <script>
+    function filterCards(category, btn) {
+      // Mise à jour bouton actif
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Filtrage des cartes
+      document.querySelectorAll('.case-card').forEach(card => {
+        const cats = card.dataset.category || '';
+        if (category === 'all' || cats.includes(category)) {
+          card.style.display = '';
+          // Petite animation
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(10px)';
+          setTimeout(() => {
+            card.style.transition = 'opacity .3s, transform .3s';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 10);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
+<!--  -->
